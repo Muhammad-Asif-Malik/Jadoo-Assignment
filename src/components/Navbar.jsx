@@ -29,9 +29,15 @@ const Navbar = () => {
           </ul>
         </nav>
         {open ? (
-          <HiMenuAlt3 onClick={toggle} className="text-4xl md:hidden" />
+          <HiMenuAlt3
+            onClick={toggle}
+            className="text-4xl md:hidden relative z-[300]"
+          />
         ) : (
-          <HiMenuAlt1 onClick={toggle} className="text-4xl md:hidden" />
+          <HiMenuAlt1
+            onClick={toggle}
+            className="text-4xl md:hidden relative z-[300]"
+          />
         )}
       </div>
       <ResponsiveMenu open={open} />

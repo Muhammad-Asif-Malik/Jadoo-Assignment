@@ -5,7 +5,7 @@ import { Play } from "lucide-react";
 const Hero = () => {
   return (
     <div
-      className="w-full overflow-hidden px-[80px]"
+      className="w-full overflow-hidden px-4 md:px-[80px]"
       style={{
         backgroundSize: "cover",
         backgroundRepeat: "no-repeat",
